@@ -22,7 +22,7 @@ I work with React.js, Node.js, Express.js, MongoDB, Python, and FastAPI. My expe
 
 ## Connect With Me
 
-- [LinkedIn] (https://www.linkedin.com/in/anukalp-agarwal-2668b3376/)
+- [LinkedIn](https://www.linkedin.com/in/anukalp-agarwal-2668b3376/)
 - [Portfolio](https://portfolio-sigma-ochre-ep4cdch7l4.vercel.app/)
-- [Email] anukalpagarwal24@gmail.com
-- [X] (https://x.com/AgarwalAnukalp)
+- [Email](anukalpagarwal24@gmail.com)
+- [Twitter](https://x.com/AgarwalAnukalp)
