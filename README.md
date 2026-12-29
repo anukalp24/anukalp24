@@ -16,13 +16,12 @@ I work with React.js, Node.js, Express.js, MongoDB, Python, and FastAPI. My expe
 - **Frontend:** React.js, HTML, and CSS.
 - **Backend:** Express.js, Node.js, FastAPI, REST APIs, JWT authentication, and backend system design.
 - **Database:** MongoDB and ChromaDB.
-- **RAG Systems:** LangChain, ChromaDB, Hugging Face embeddings, semantic retrieval, and cross-encoder reranking.
+- **RAG Systems:** LangChain, ChromaDB, Hugging Face embeddings, and cross-encoder reranking.
 - **Agentic AI:** LangGraph, AI agents, multi-agent orchestration, and MCP servers.
 - **Development Tools:** Git, GitHub, LiteLLM, Vercel, and Render.
 
 ## Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/anukalp-agarwal-2668b3376/)
-- [Portfolio](https://portfolio-sigma-ochre-ep4cdch7l4.vercel.app/)
-- [Email](anukalpagarwal24@gmail.com)
-- [Twitter](https://x.com/AgarwalAnukalp)
+- [LinkedIn](https://www.linkedin.com/in/anukalp-agarwal-2668b3376/) - [Portfolio](https://portfolio-sigma-ochre-ep4cdch7l4.vercel.app/)
+- [Twitter](https://x.com/AgarwalAnukalp) - [Email](anukalpagarwal24@gmail.com)
+
